@@ -1,0 +1,33 @@
+participant_id,participant_code,question,category,evidence
+8,Strawberry,view_of_avs,control_trust_safety,"I think it is important for the people to have some degree of control over AVs, because some may people may be skeptical about AVs capabilities and it makes the system more trustworthy to them if the people feel they are in control."
+10,Onion,view_of_avs,control_trust_safety,Sinto me mais segura.
+6,Banana,view_of_avs,control_trust_safety,"It increases trust and comfort, because users feel safer knowing they can intervene if needed."
+7,Watermelon,view_of_avs,control_trust_safety,A ideia de que posso intervir e dar um comando ao AV em último recurso aumenta muito a minha confiança no seu uso.
+12,Orange,view_of_avs,control_trust_safety,"Melhorou, sendo que ajuda a confiança do pedestre em se sentir seguro."
+14,Peas,view_of_avs,control_trust_safety,It enhances trust if there is an underlying other security mechanism.
+18,Lettuce,view_of_avs,control_trust_safety,De maneira geral faz me sentir mais seguro.
+19,Cucumber,view_of_avs,control_trust_safety,Sinto que torna a experiência mais segura. 
+15,Carrot,view_of_avs,control_trust_safety,"Makes me feel like I can control the AV, which makes me feel safer and more empowered.  However, it also makes me wonder how efficient that is for the AVs operation."
+13,Spinach,view_of_avs,control_trust_safety,Deixa-me mais seguro enquanto utilizador da estrada
+20,Pepper,view_of_avs,control_trust_safety,Sinto-me um pouco mais seguro
+3,Pear,control,response_delay_or_repetition,"Foi preciso enviar o comando várias vezes para o carro parar, logo não me senti muito em controlo do sistema."
+4,Pineapple,control,response_delay_or_repetition,I felt like i did not have that much control because while the sound warning vanished as soon as i said stop the car on the other hand did nog stop immediately
+9,Tomato,control,response_delay_or_repetition,Algum controlo mas não parou assim que lhe disse stop e tive de repetir.
+14,Peas,control,response_delay_or_repetition,A little. At first the AV did not stop in time
+16,Potato,control,response_delay_or_repetition,Não muita. Tive de pedir para o carro para 3 vezes. Talvez por causa do tempo de resposta. 
+18,Lettuce,control,response_delay_or_repetition,"Da primeira vez o carro continuou a andar até ser demasiado tarde, da segunda vez funcionou bastante bem."
+12,Orange,control,acknowledgment_or_state_feedback,"No geral funcionou bem, contudo acho que o utilizador devia ser avisado sobre o estado da tarefa. Ou seja, saber se o comando de voz foi reconhecido e, posteriormente, se o carro recebeu também o comando para parar."
+20,Pepper,control,acknowledgment_or_state_feedback,"Senti-me meio em controle, sabia que ia parar, mas não tinha muita indicação se ele realmente ia parar ou não. "
+9,Tomato,view_of_avs,no_personal_safety_gain,"Não acho que me faça pessoalmente sentir mais segura, mas é um sistema interessante."
+16,Potato,view_of_avs,already_confident_without_voice,"Não muita. Também me senti confiante quando o carro estava a atuar sozinho. O facto de para bastante antes também ajuda a criar essa confiança
+"
+8,Strawberry,wake_words,wake_accidental_activation,"I think a wake-up word in this system may be helpful in order to prevent the AV of misinterpreting regular conversations as commands. This may cause the AV to behave unpredictably in real case scenario which can be dangerous. My suggestion for the word is ""Pix""."
+7,Watermelon,wake_words,wake_accidental_activation,"Numa situação normal, as wake-up words podem ser vantajosas porque evitam ativações acidentais e garantem que o sistema só reage a comandos dirigidos ao veículo. No entanto, em situações caóticas ou de risco iminente, exigir uma ‘palavra mágica’ pode atrasar a reação de um VRU ou até levar a que ele a esqueça sob stress. Isso pode ser perigoso: por exemplo, se um VRU gritar ‘PÁRA!’ por reflexo ao ver o veículo aproximar-se, o sistema poderia não reagir por falta da wake-up word, aumentando o risco de acidente."
+7,Watermelon,wake_words,wake_urgency_cost,"Numa situação normal, as wake-up words podem ser vantajosas porque evitam ativações acidentais e garantem que o sistema só reage a comandos dirigidos ao veículo. No entanto, em situações caóticas ou de risco iminente, exigir uma ‘palavra mágica’ pode atrasar a reação de um VRU ou até levar a que ele a esqueça sob stress. Isso pode ser perigoso: por exemplo, se um VRU gritar ‘PÁRA!’ por reflexo ao ver o veículo aproximar-se, o sistema poderia não reagir por falta da wake-up word, aumentando o risco de acidente."
+16,Potato,wake_words,wake_urgency_cost,Não. Penso que ia criar um delay e poderia levar a colisão. Têm de ser palavras chaves rápidas de serem usadas
+15,Carrot,wake_words,wake_urgency_cost,"I don't like the idea of a wake up word, especially because this is a safety-critical scenario, where I don't want to first worry about activating the system and THEN worry about actually issuing my desired command"
+17,Brocoli,wake_words,wake_technical_complexity,"Acho que acrescentar wake-up words pode tornar o sistema mais responsivo, mas mais complicado para utilizadores menos versados em tecnologia."
+7,Watermelon,crossed_before_stop,reported_early_crossing,"Num dos testes, sim. Confiei que o AV ia parar, e parou."
+14,Peas,crossed_before_stop,reported_early_crossing,"In the first 2 times, yes, because I saw it was further away, if I detected it didnt stop while I was crossing, I would sprint to the other side (the closest one to safety).
+On the last test, I wasn't sure if the AV would recognize voices well. I said it when it was close and it didn't stop. Which made me, on the second attempt, to say it louder and wait more for safety cues."
+13,Spinach,crossed_before_stop,reported_early_crossing,"Sim exceto na que tinha de ser eu a dar o aviso pois tinha de perceber se ele me timha compreendido,nas outras confiei no sistema e passei se achei seguro mesmo que sabendo q ele eventualmente me ia ver e parar sozinho"

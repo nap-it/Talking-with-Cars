@@ -1,0 +1,62 @@
+{
+  "n": 20,
+  "age": {
+    "mean": 24.1,
+    "sd": 2.7125439603519985,
+    "minimum": 20,
+    "maximum": 30
+  },
+  "ati": {
+    "range": [
+      1,
+      6
+    ],
+    "mean": 4.144444444444445,
+    "sd": 0.4756582935424594,
+    "alpha": 0.6377800114876506
+  },
+  "familiarity": {
+    "mean": 2.75,
+    "sd": 1.019545822516343
+  },
+  "gender": {
+    "Male": 13,
+    "Female": 7
+  },
+  "profession": {
+    "Researcher": 10,
+    "Student": 5,
+    "Bolseiro de Investigação": 1,
+    "Student/Researcher": 1,
+    "PhD student": 1,
+    "Phd Student": 1,
+    "estudante": 1
+  },
+  "prescription_glasses": {
+    "No": 11,
+    "Yes": 9
+  },
+  "previous_study": {
+    "No": 17,
+    "Yes": 3
+  },
+  "vr_ar_frequency": {
+    "I have tried VR or AR once or twice.": 13,
+    "I occasionally use VR or AR (e.g., a few times a year).": 4,
+    "I have never used VR or AR.": 2,
+    "I frequently use VR or AR (e.g., weekly or more often).": 1
+  },
+  "headset_disturbance": {
+    "n": 20,
+    "q25": 1.0,
+    "median": 2.0,
+    "q75": 3.0,
+    "counts": {
+      "1": 7,
+      "2": 6,
+      "3": 4,
+      "4": 3,
+      "5": 0
+    }
+  }
+}

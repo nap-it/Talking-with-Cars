@@ -1,0 +1,10 @@
+category,question,definition
+control_trust_safety,view_of_avs,"Explicit association between an ability to intervene and trust, confidence, comfort, or perceived safety. Conditional benefits are included."
+response_delay_or_repetition,control,"A delayed, repeated, or initially ineffective stop response in the control answer. This includes reported behavior rather than measured latency."
+acknowledgment_or_state_feedback,control,"Uncertainty about acknowledgment or impending vehicle behavior, or an explicit request for task-state feedback."
+no_personal_safety_gain,view_of_avs,Explicit statement of no personal increase in perceived safety.
+already_confident_without_voice,view_of_avs,Confidence already present when the vehicle acted autonomously.
+wake_accidental_activation,wake_words,Wake words discussed as protection against unintended activation.
+wake_urgency_cost,wake_words,"Activation phrases discussed as causing delay, extra effort, or difficulty under urgent conditions."
+wake_technical_complexity,wake_words,Potential complication for less technically experienced users.
+reported_early_crossing,crossed_before_stop,Explicit report of crossing before standstill in at least one trial. These answers are not matched to a particular analyzed trial.

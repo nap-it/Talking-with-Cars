@@ -1,0 +1,186 @@
+file,field,encoding_or_unit,role,missing
+data/source/demographics.csv,Subject Nr,identifier,key,empty cell
+data/source/demographics.csv,Code,identifier,key,empty cell
+data/source/demographics.csv,What is your age?,years,response,empty cell
+data/source/demographics.csv,Which gender do you identify with?,text,response,empty cell
+data/source/demographics.csv,What is your profession?,text,response,empty cell
+data/source/demographics.csv,Do you wear prescription glasses?,text,response,empty cell
+data/source/demographics.csv,I like to occupy myself in greater detail with technical systems.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,I like testing the functions of new technical systems.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,I predominantly deal with technical systems because I have to.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,"When I have a new technical system in front of me, I try it out intensively",agreement label; 1–6,response,empty cell
+data/source/demographics.csv,I enjoy spending time becoming acquainted with a new technical system.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,It is enough for me that a technical system works; I don’t care how or why.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,I try to understand how a technical system exactly works.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,It is enough for me to know the basic functions of a technical system,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,I try to make full use of the capabilities of a technical system.,agreement label; 1–6,response,empty cell
+data/source/demographics.csv,How would you rate your familiarity with Virtual Reality (VR) and Augmented Reality (AR) technology?,1–5,response,empty cell
+data/source/demographics.csv,How often have you used Virtual Reality (VR) and Augmented Reality (AR) technologies?,text,response,empty cell
+data/source/demographics.csv,Sum ATI  Score,see scoring procedures,cached participant composite,empty cell
+data/source/demographics.csv,Individual ATI  Score,see scoring procedures,cached participant composite,empty cell
+data/source/demographics.csv,Have you participated in our last user study?,text,response,empty cell
+data/source/no_ar.csv,Subject Nr,identifier,key,empty cell
+data/source/no_ar.csv,Code,identifier,key,empty cell
+data/source/no_ar.csv,AV Distance to Pedestrian when started braking,metres,observation,empty cell
+data/source/no_ar.csv,Did the participant cross before the car stopped?,text,response,empty cell
+data/source/no_ar.csv,How mentally demanding was the task?,position 1–21,response,empty cell
+data/source/no_ar.csv,How physically demanding was the task?,position 1–21,response,empty cell
+data/source/no_ar.csv,How hurried or rushed was the pace of the task?,position 1–21,response,empty cell
+data/source/no_ar.csv,How successful were you in accomplishing what you were asked to do?,position 1–21,response,empty cell
+data/source/no_ar.csv,How hard did you have to work to accomplish your level of performance?,position 1–21,response,empty cell
+data/source/no_ar.csv,"How insecure, discouraged, irritated, stressed, and annoyed were you?",position 1–21,response,empty cell
+data/source/no_ar.csv,Individual NASA-TLX Score (%),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,How safe did you feel during this task?,0–100,response,empty cell
+data/source/no_ar.csv,Number of times the user looked before crossing,text,response,empty cell
+data/source/no_ar.csv,The system is capable of interpreting situations correctly.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The system state was always clear to me.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I already know similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The developers are trustworthy.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,One should be careful with unfamiliar automated systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The system works reliably.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The system reacts unpredictably.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The developers take my well-being seriously.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I trust the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,A system malfunction is likely.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I was able to understand why things happened.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I rather trust a system than mistrust it.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The system is capable of taking over complicated tasks.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I can rely on the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,The system might make sporadic errors.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,It is difficult to identify what the system will do next.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I have already used similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,Automated systems generally work well.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,I am confident about the system's capabilities.,agreement label; 1–5 or No response,response,empty cell
+data/source/no_ar.csv,Reliability/Competence (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Understanding/Predictability (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Familiarity (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Intention of Developers (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Propensity to Trust (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Trust in Automation (mean),see scoring procedures,cached participant composite,empty cell
+data/source/no_ar.csv,Overall TiA (mean; use with caution),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Subject Nr,identifier,key,empty cell
+data/source/ar.csv,Code,identifier,key,empty cell
+data/source/ar.csv,AV Distance to Pedestrian when started braking,metres,observation,empty cell
+data/source/ar.csv,Did the participant cross before the car stopped?,text,response,empty cell
+data/source/ar.csv,How mentally demanding was the task?,position 1–21,response,empty cell
+data/source/ar.csv,How physically demanding was the task?,position 1–21,response,empty cell
+data/source/ar.csv,How hurried or rushed was the pace of the task?,position 1–21,response,empty cell
+data/source/ar.csv,How successful were you in accomplishing what you were asked to do?,position 1–21,response,empty cell
+data/source/ar.csv,How hard did you have to work to accomplish your level of performance?,position 1–21,response,empty cell
+data/source/ar.csv,"How insecure, discouraged, irritated, stressed, and annoyed were you?",position 1–21,response,empty cell
+data/source/ar.csv,Individual NASA-TLX Score (%),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,How safe did you feel during this task?,0–100,response,empty cell
+data/source/ar.csv,Number of times the user looked before crossing,text,response,empty cell
+data/source/ar.csv,I think that I would like to use this system frequently,agreement 1–5,response,empty cell
+data/source/ar.csv,I found the system unnecessarily complex,agreement 1–5,response,empty cell
+data/source/ar.csv,I thought the system was easy to use,agreement 1–5,response,empty cell
+data/source/ar.csv,I think that I would need the support of a technical person to be able to use this system,agreement 1–5,response,empty cell
+data/source/ar.csv,I found the various functions in this system were well integrated,agreement 1–5,response,empty cell
+data/source/ar.csv,I thought there was too much inconsistency in this system,agreement 1–5,response,empty cell
+data/source/ar.csv,I would imagine that most people would learn to use this system very quickly,agreement 1–5,response,empty cell
+data/source/ar.csv,I found the system very cumbersome to use,agreement 1–5,response,empty cell
+data/source/ar.csv,I felt very confident using the system,agreement 1–5,response,empty cell
+data/source/ar.csv,I needed to learn a lot of things before I could get going with this system,agreement 1–5,response,empty cell
+data/source/ar.csv,Individual SUS Score,see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,The system is capable of interpreting situations correctly.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The system state was always clear to me.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I already know similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The developers are trustworthy.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,One should be careful with unfamiliar automated systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The system works reliably.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The system reacts unpredictably.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The developers take my well-being seriously.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I trust the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,A system malfunction is likely.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I was able to understand why things happened.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I rather trust a system than mistrust it.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The system is capable of taking over complicated tasks.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I can rely on the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,The system might make sporadic errors.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,It is difficult to identify what the system will do next.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I have already used similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,Automated systems generally work well.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,I am confident about the system's capabilities.,agreement label; 1–5 or No response,response,empty cell
+data/source/ar.csv,Reliability/Competence (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Understanding/Predictability (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Familiarity (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Intention of Developers (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Propensity to Trust (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Trust in Automation (mean),see scoring procedures,cached participant composite,empty cell
+data/source/ar.csv,Overall TiA (mean; use with caution),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Subject Nr,identifier,key,empty cell
+data/source/voice.csv,Code,identifier,key,empty cell
+data/source/voice.csv,AV Distance to Pedestrian when they command stop,metres,observation,empty cell
+data/source/voice.csv,AV Distance to Pedestrian when started braking,metres,observation,empty cell
+data/source/voice.csv,How mentally demanding was the task?,position 1–21,response,empty cell
+data/source/voice.csv,How physically demanding was the task?,position 1–21,response,empty cell
+data/source/voice.csv,How hurried or rushed was the pace of the task?,position 1–21,response,empty cell
+data/source/voice.csv,How successful were you in accomplishing what you were asked to do?,position 1–21,response,empty cell
+data/source/voice.csv,How hard did you have to work to accomplish your level of performance?,position 1–21,response,empty cell
+data/source/voice.csv,"How insecure, discouraged, irritated, stressed, and annoyed were you?",position 1–21,response,empty cell
+data/source/voice.csv,Individual NASA-TLX Score (%),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,How safe did you feel during this task?,0–100,response,empty cell
+data/source/voice.csv,Number of times the user looked before crossing,text,response,empty cell
+data/source/voice.csv,I think that I would like to use this system frequently,agreement 1–5,response,empty cell
+data/source/voice.csv,I found the system unnecessarily complex,agreement 1–5,response,empty cell
+data/source/voice.csv,I thought the system was easy to use,agreement 1–5,response,empty cell
+data/source/voice.csv,I think that I would need the support of a technical person to be able to use this system,agreement 1–5,response,empty cell
+data/source/voice.csv,I found the various functions in this system were well integrated,agreement 1–5,response,empty cell
+data/source/voice.csv,I thought there was too much inconsistency in this system,agreement 1–5,response,empty cell
+data/source/voice.csv,I would imagine that most people would learn to use this system very quickly,agreement 1–5,response,empty cell
+data/source/voice.csv,I found the system very cumbersome to use,agreement 1–5,response,empty cell
+data/source/voice.csv,I felt very confident using the system,agreement 1–5,response,empty cell
+data/source/voice.csv,I needed to learn a lot of things before I could get going with this system,agreement 1–5,response,empty cell
+data/source/voice.csv,Individual SUS Score,see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,The system is capable of interpreting situations correctly.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The system state was always clear to me.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I already know similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The developers are trustworthy.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,One should be careful with unfamiliar automated systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The system works reliably.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The system reacts unpredictably.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The developers take my well-being seriously.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I trust the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,A system malfunction is likely.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I was able to understand why things happened.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I rather trust a system than mistrust it.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The system is capable of taking over complicated tasks.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I can rely on the system.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,The system might make sporadic errors.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,It is difficult to identify what the system will do next.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I have already used similar systems.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,Automated systems generally work well.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,I am confident about the system's capabilities.,agreement label; 1–5 or No response,response,empty cell
+data/source/voice.csv,Reliability/Competence (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Understanding/Predictability (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Familiarity (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Intention of Developers (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Propensity to Trust (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Trust in Automation (mean),see scoring procedures,cached participant composite,empty cell
+data/source/voice.csv,Overall TiA (mean; use with caution),see scoring procedures,cached participant composite,empty cell
+data/source/interview.csv,participant_id,identifier,key,empty cell
+data/source/interview.csv,participant_code,identifier,key,empty cell
+data/source/interview.csv,control,text,response,empty cell
+data/source/interview.csv,view_of_avs,text,response,empty cell
+data/source/interview.csv,wake_words,text,response,empty cell
+data/source/interview.csv,crossed_before_stop,text,response,empty cell
+data/source/interview.csv,headset_disturbance,1–5,response,empty cell
+data/source/video_events.csv,participant_id,identifier,key,empty cell
+data/source/video_events.csv,participant_code,identifier,key,empty cell
+data/source/video_events.csv,condition,No AR / AR / Voice,condition,empty cell
+data/source/video_events.csv,zero_looking_interval,0/1,observation flag,empty cell
+data/source/video_events.csv,gaze_start_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,gaze_start_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,gaze_end_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,gaze_end_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,vehicle_standstill_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,vehicle_standstill_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,first_foot_lift_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,first_foot_lift_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,crossing_start_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,crossing_start_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,crossing_end_relative_whole_seconds,seconds,relative event component,empty cell
+data/source/video_events.csv,crossing_end_fraction_field,original final component; primary divisor 100,event component,empty cell
+data/source/video_events.csv,source_looking_seconds,seconds,cached interval,empty cell
+data/source/video_events.csv,source_initiation_seconds,seconds,cached interval,empty cell
+data/source/video_events.csv,source_crossing_seconds,seconds,cached interval,empty cell

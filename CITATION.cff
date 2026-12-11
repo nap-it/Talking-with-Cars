@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: "If you use this software or these study materials, please cite them as below."
+type: software
+title: "Talking with Cars: HoloLens 2 Application and Study Materials"
+abstract: >-
+  Microsoft HoloLens 2 application that lets a pedestrian ask an approaching
+  autonomous vehicle to stop and see its response, together with the materials
+  of its 20-participant outdoor user study: protocol, questionnaires, scoring
+  procedures, anonymized responses, and analysis code.
+version: "1.0.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/nap-it/talking-with-cars"
+keywords:
+  - augmented reality
+  - autonomous vehicles
+  - pedestrian interaction
+  - speech interfaces
+  - vehicle-to-everything communication
+  - HoloLens 2
+authors:
+  - family-names: "Clérigo"
+    given-names: "André"
+    email: "andreclerigo@ua.pt"
+    orcid: "https://orcid.org/0009-0006-5712-2377"
+    affiliation: "University of Aveiro and Instituto de Telecomunicações, Aveiro, Portugal"
+  - family-names: "Schrapel"
+    given-names: "Maximilian"
+    email: "maximilian.schrapel@kit.edu"
+    orcid: "https://orcid.org/0009-0003-8098-5232"
+    affiliation: "Karlsruhe Institute of Technology, Karlsruhe, Germany"
+  - family-names: "Silva"
+    given-names: "Gonçalo Lourenço"
+    email: "goncalolsilva@av.it.pt"
+    affiliation: "Instituto de Telecomunicações, Aveiro, Portugal"
+  - family-names: "Rito"
+    given-names: "Pedro"
+    email: "pedrorito@ua.pt"
+    orcid: "https://orcid.org/0000-0002-1151-9268"
+    affiliation: "University of Aveiro and Instituto de Telecomunicações, Aveiro, Portugal"
+  - family-names: "Sargento"
+    given-names: "Susana"
+    email: "susana@ua.pt"
+    orcid: "https://orcid.org/0000-0001-8761-8281"
+    affiliation: "University of Aveiro and Instituto de Telecomunicações, Aveiro, Portugal"
+  - family-names: "Vinel"
+    given-names: "Alexey"
+    orcid: "https://orcid.org/0000-0003-4894-4134"
+    affiliation: "Karlsruhe Institute of Technology, Karlsruhe, Germany, and Halmstad University, Halmstad, Sweden"
+references:
+  - type: conference-paper
+    title: "SafeARCross: Augmented Reality Collision Warnings and Virtual Traffic Lights for Pedestrian Safety"
+    authors:
+      - family-names: "Clérigo"
+        given-names: "André"
+      - family-names: "Schrapel"
+        given-names: "Maximilian"
+      - family-names: "Teixeira"
+        given-names: "Pedro"
+      - family-names: "Rito"
+        given-names: "Pedro"
+      - family-names: "Sargento"
+        given-names: "Susana"
+      - family-names: "Vinel"
+        given-names: "Alexey"
+    collection-title: "Proceedings of the 16th International Conference on Automotive User Interfaces and Interactive Vehicular Applications"
+    publisher:
+      name: "ACM"
+    start: 63
+    end: 73
+    year: 2024
+    doi: "10.1145/3640792.3675734"
+  - type: article
+    title: "HoloLens 2 Sensor Streaming"
+    authors:
+      - family-names: "Dibene"
+        given-names: "Juan C."
+      - family-names: "Dunn"
+        given-names: "Enrique"
+    year: 2022
+    identifiers:
+      - type: other
+        value: "arXiv:2211.02648"
+    url: "https://arxiv.org/abs/2211.02648"

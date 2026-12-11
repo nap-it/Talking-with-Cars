@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "study_workbook": "6fdfd03db8d95b6a23b1b4c8aaede848248941924004ac48911dfc70c526737b",
+    "interview_workbook": "cf3bca83374a156b89aebd0ec6b9a606e3e03569d190f1b08cf7e50378ac0d1d",
+    "timing_workbook": "29ef5db5e777605e0239d31a989bb21a114e0f6245fc05cb099d1a0b5568d6f6"
+  },
+  "records": {
+    "demographics": 20,
+    "condition_responses": 60,
+    "interview": 20,
+    "video_trials": 60
+  },
+  "event_time_origin": "Earliest nonzero whole-second event separately for each participant; absolute origins are not released.",
+  "timing_checks": {
+    "cached_duration_cells_compared": 180,
+    "mismatches": 0,
+    "source_fraction_divisor": 100
+  },
+  "code_normalization": "Trim whitespace; case-insensitive matching; Brocolli maps to Brocoli; use study workbook spelling.",
+  "text_normalization": "Decode escaped carriage returns only; spelling and language preserved."
+}

@@ -1,0 +1,8 @@
+{
+  "participant_code": "Insert the code that was given to you by the research team",
+  "control": "How much control did you feel to had over the AV when you could interact using voice? Note: Pode responder em Português",
+  "view_of_avs": "How does the capability of having some degree of control over the AV influence your view on AVs? Note: Pode responder em Português",
+  "wake_words": "Wake-up words help voice systems to activate (e.g., Ok Google, and Hey Siri). What is your view on wake-up words in this situation? What wake-up words would you envision to be useful? Note: Pode responder em Português",
+  "crossed_before_stop": "Did you cross before the AV stopped? If so, why? Note: Pode responder em Português",
+  "headset_disturbance": "Was the headset disturbing to wear for this experiment?"
+}

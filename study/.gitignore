@@ -1,0 +1,16 @@
+# Python environment
+/.venv/
+__pycache__/
+
+# Outputs written by analysis/run_all.py. Only the compact result tables are tracked.
+/generated/**
+!/generated/*/
+!/generated/behavioral_analysis/primary_descriptives.csv
+!/generated/behavioral_analysis/primary_omnibus.csv
+!/generated/behavioral_analysis/primary_paired_contrasts.csv
+!/generated/demographics_interview/interview_category_counts.csv
+!/generated/demographics_interview/summary.json
+!/generated/manuscript_tables/primary_contrasts.csv
+!/generated/manuscript_tables/primary_outcomes.csv
+!/generated/manuscript_tables/reliability.csv
+!/generated/manuscript_tables/tia_subscales.csv

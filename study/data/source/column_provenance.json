@@ -1,0 +1,1274 @@
+[
+  {
+    "file": "demographics.csv",
+    "field": "Subject Nr",
+    "source_sheet": "Demographics",
+    "source_column": "B",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Code",
+    "source_sheet": "Demographics",
+    "source_column": "C",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "What is your age?",
+    "source_sheet": "Demographics",
+    "source_column": "D",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Which gender do you identify with?",
+    "source_sheet": "Demographics",
+    "source_column": "E",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "What is your profession?",
+    "source_sheet": "Demographics",
+    "source_column": "F",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Do you wear prescription glasses?",
+    "source_sheet": "Demographics",
+    "source_column": "G",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I like to occupy myself in greater detail with technical systems.",
+    "source_sheet": "Demographics",
+    "source_column": "H",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I like testing the functions of new technical systems.",
+    "source_sheet": "Demographics",
+    "source_column": "I",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I predominantly deal with technical systems because I have to.",
+    "source_sheet": "Demographics",
+    "source_column": "J",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "When I have a new technical system in front of me, I try it out intensively",
+    "source_sheet": "Demographics",
+    "source_column": "K",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I enjoy spending time becoming acquainted with a new technical system.",
+    "source_sheet": "Demographics",
+    "source_column": "L",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "It is enough for me that a technical system works; I don’t care how or why.",
+    "source_sheet": "Demographics",
+    "source_column": "M",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I try to understand how a technical system exactly works.",
+    "source_sheet": "Demographics",
+    "source_column": "N",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "It is enough for me to know the basic functions of a technical system",
+    "source_sheet": "Demographics",
+    "source_column": "O",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "I try to make full use of the capabilities of a technical system.",
+    "source_sheet": "Demographics",
+    "source_column": "P",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "How would you rate your familiarity with Virtual Reality (VR) and Augmented Reality (AR) technology?",
+    "source_sheet": "Demographics",
+    "source_column": "Q",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "How often have you used Virtual Reality (VR) and Augmented Reality (AR) technologies?",
+    "source_sheet": "Demographics",
+    "source_column": "R",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Sum ATI  Score",
+    "source_sheet": "Demographics",
+    "source_column": "T",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Individual ATI  Score",
+    "source_sheet": "Demographics",
+    "source_column": "U",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "demographics.csv",
+    "field": "Have you participated in our last user study?",
+    "source_sheet": "Demographics",
+    "source_column": "Y",
+    "source_header_row": 2,
+    "source_participant_rows": "3:22"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Subject Nr",
+    "source_sheet": "No AR",
+    "source_column": "B",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Code",
+    "source_sheet": "No AR",
+    "source_column": "C",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "AV Distance to Pedestrian when started braking",
+    "source_sheet": "No AR",
+    "source_column": "D",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Did the participant cross before the car stopped?",
+    "source_sheet": "No AR",
+    "source_column": "E",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How mentally demanding was the task?",
+    "source_sheet": "No AR",
+    "source_column": "F",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How physically demanding was the task?",
+    "source_sheet": "No AR",
+    "source_column": "G",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How hurried or rushed was the pace of the task?",
+    "source_sheet": "No AR",
+    "source_column": "H",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How successful were you in accomplishing what you were asked to do?",
+    "source_sheet": "No AR",
+    "source_column": "I",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How hard did you have to work to accomplish your level of performance?",
+    "source_sheet": "No AR",
+    "source_column": "J",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How insecure, discouraged, irritated, stressed, and annoyed were you?",
+    "source_sheet": "No AR",
+    "source_column": "K",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Individual NASA-TLX Score (%)",
+    "source_sheet": "No AR",
+    "source_column": "L",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "How safe did you feel during this task?",
+    "source_sheet": "No AR",
+    "source_column": "Q",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Number of times the user looked before crossing",
+    "source_sheet": "No AR",
+    "source_column": "R",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system is capable of interpreting situations correctly.",
+    "source_sheet": "No AR",
+    "source_column": "T",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system state was always clear to me.",
+    "source_sheet": "No AR",
+    "source_column": "U",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I already know similar systems.",
+    "source_sheet": "No AR",
+    "source_column": "V",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The developers are trustworthy.",
+    "source_sheet": "No AR",
+    "source_column": "W",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "One should be careful with unfamiliar automated systems.",
+    "source_sheet": "No AR",
+    "source_column": "X",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system works reliably.",
+    "source_sheet": "No AR",
+    "source_column": "Y",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system reacts unpredictably.",
+    "source_sheet": "No AR",
+    "source_column": "Z",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The developers take my well-being seriously.",
+    "source_sheet": "No AR",
+    "source_column": "AA",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I trust the system.",
+    "source_sheet": "No AR",
+    "source_column": "AB",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "A system malfunction is likely.",
+    "source_sheet": "No AR",
+    "source_column": "AC",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I was able to understand why things happened.",
+    "source_sheet": "No AR",
+    "source_column": "AD",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I rather trust a system than mistrust it.",
+    "source_sheet": "No AR",
+    "source_column": "AE",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system is capable of taking over complicated tasks.",
+    "source_sheet": "No AR",
+    "source_column": "AF",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I can rely on the system.",
+    "source_sheet": "No AR",
+    "source_column": "AG",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "The system might make sporadic errors.",
+    "source_sheet": "No AR",
+    "source_column": "AH",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "It is difficult to identify what the system will do next.",
+    "source_sheet": "No AR",
+    "source_column": "AI",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I have already used similar systems.",
+    "source_sheet": "No AR",
+    "source_column": "AJ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Automated systems generally work well.",
+    "source_sheet": "No AR",
+    "source_column": "AK",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "I am confident about the system's capabilities.",
+    "source_sheet": "No AR",
+    "source_column": "AL",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Reliability/Competence (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AM",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Understanding/Predictability (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AN",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Familiarity (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AO",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Intention of Developers (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AP",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Propensity to Trust (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AQ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Trust in Automation (mean)",
+    "source_sheet": "No AR",
+    "source_column": "AR",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "no_ar.csv",
+    "field": "Overall TiA (mean; use with caution)",
+    "source_sheet": "No AR",
+    "source_column": "AS",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Subject Nr",
+    "source_sheet": "AR",
+    "source_column": "B",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Code",
+    "source_sheet": "AR",
+    "source_column": "C",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "AV Distance to Pedestrian when started braking",
+    "source_sheet": "AR",
+    "source_column": "D",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Did the participant cross before the car stopped?",
+    "source_sheet": "AR",
+    "source_column": "E",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How mentally demanding was the task?",
+    "source_sheet": "AR",
+    "source_column": "F",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How physically demanding was the task?",
+    "source_sheet": "AR",
+    "source_column": "G",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How hurried or rushed was the pace of the task?",
+    "source_sheet": "AR",
+    "source_column": "H",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How successful were you in accomplishing what you were asked to do?",
+    "source_sheet": "AR",
+    "source_column": "I",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How hard did you have to work to accomplish your level of performance?",
+    "source_sheet": "AR",
+    "source_column": "J",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How insecure, discouraged, irritated, stressed, and annoyed were you?",
+    "source_sheet": "AR",
+    "source_column": "K",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Individual NASA-TLX Score (%)",
+    "source_sheet": "AR",
+    "source_column": "L",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "How safe did you feel during this task?",
+    "source_sheet": "AR",
+    "source_column": "Q",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Number of times the user looked before crossing",
+    "source_sheet": "AR",
+    "source_column": "R",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I think that I would like to use this system frequently",
+    "source_sheet": "AR",
+    "source_column": "T",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I found the system unnecessarily complex",
+    "source_sheet": "AR",
+    "source_column": "U",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I thought the system was easy to use",
+    "source_sheet": "AR",
+    "source_column": "V",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I think that I would need the support of a technical person to be able to use this system",
+    "source_sheet": "AR",
+    "source_column": "W",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I found the various functions in this system were well integrated",
+    "source_sheet": "AR",
+    "source_column": "X",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I thought there was too much inconsistency in this system",
+    "source_sheet": "AR",
+    "source_column": "Y",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I would imagine that most people would learn to use this system very quickly",
+    "source_sheet": "AR",
+    "source_column": "Z",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I found the system very cumbersome to use",
+    "source_sheet": "AR",
+    "source_column": "AA",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I felt very confident using the system",
+    "source_sheet": "AR",
+    "source_column": "AB",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I needed to learn a lot of things before I could get going with this system",
+    "source_sheet": "AR",
+    "source_column": "AC",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Individual SUS Score",
+    "source_sheet": "AR",
+    "source_column": "AD",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system is capable of interpreting situations correctly.",
+    "source_sheet": "AR",
+    "source_column": "AI",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system state was always clear to me.",
+    "source_sheet": "AR",
+    "source_column": "AJ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I already know similar systems.",
+    "source_sheet": "AR",
+    "source_column": "AK",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The developers are trustworthy.",
+    "source_sheet": "AR",
+    "source_column": "AL",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "One should be careful with unfamiliar automated systems.",
+    "source_sheet": "AR",
+    "source_column": "AM",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system works reliably.",
+    "source_sheet": "AR",
+    "source_column": "AN",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system reacts unpredictably.",
+    "source_sheet": "AR",
+    "source_column": "AO",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The developers take my well-being seriously.",
+    "source_sheet": "AR",
+    "source_column": "AP",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I trust the system.",
+    "source_sheet": "AR",
+    "source_column": "AQ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "A system malfunction is likely.",
+    "source_sheet": "AR",
+    "source_column": "AR",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I was able to understand why things happened.",
+    "source_sheet": "AR",
+    "source_column": "AS",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I rather trust a system than mistrust it.",
+    "source_sheet": "AR",
+    "source_column": "AT",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system is capable of taking over complicated tasks.",
+    "source_sheet": "AR",
+    "source_column": "AU",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I can rely on the system.",
+    "source_sheet": "AR",
+    "source_column": "AV",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "The system might make sporadic errors.",
+    "source_sheet": "AR",
+    "source_column": "AW",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "It is difficult to identify what the system will do next.",
+    "source_sheet": "AR",
+    "source_column": "AX",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I have already used similar systems.",
+    "source_sheet": "AR",
+    "source_column": "AY",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Automated systems generally work well.",
+    "source_sheet": "AR",
+    "source_column": "AZ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "I am confident about the system's capabilities.",
+    "source_sheet": "AR",
+    "source_column": "BA",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Reliability/Competence (mean)",
+    "source_sheet": "AR",
+    "source_column": "BB",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Understanding/Predictability (mean)",
+    "source_sheet": "AR",
+    "source_column": "BC",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Familiarity (mean)",
+    "source_sheet": "AR",
+    "source_column": "BD",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Intention of Developers (mean)",
+    "source_sheet": "AR",
+    "source_column": "BE",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Propensity to Trust (mean)",
+    "source_sheet": "AR",
+    "source_column": "BF",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Trust in Automation (mean)",
+    "source_sheet": "AR",
+    "source_column": "BG",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "ar.csv",
+    "field": "Overall TiA (mean; use with caution)",
+    "source_sheet": "AR",
+    "source_column": "BH",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Subject Nr",
+    "source_sheet": "Voice",
+    "source_column": "B",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Code",
+    "source_sheet": "Voice",
+    "source_column": "C",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "AV Distance to Pedestrian when they command stop",
+    "source_sheet": "Voice",
+    "source_column": "D",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "AV Distance to Pedestrian when started braking",
+    "source_sheet": "Voice",
+    "source_column": "E",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How mentally demanding was the task?",
+    "source_sheet": "Voice",
+    "source_column": "F",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How physically demanding was the task?",
+    "source_sheet": "Voice",
+    "source_column": "G",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How hurried or rushed was the pace of the task?",
+    "source_sheet": "Voice",
+    "source_column": "H",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How successful were you in accomplishing what you were asked to do?",
+    "source_sheet": "Voice",
+    "source_column": "I",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How hard did you have to work to accomplish your level of performance?",
+    "source_sheet": "Voice",
+    "source_column": "J",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How insecure, discouraged, irritated, stressed, and annoyed were you?",
+    "source_sheet": "Voice",
+    "source_column": "K",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Individual NASA-TLX Score (%)",
+    "source_sheet": "Voice",
+    "source_column": "L",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "How safe did you feel during this task?",
+    "source_sheet": "Voice",
+    "source_column": "Q",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Number of times the user looked before crossing",
+    "source_sheet": "Voice",
+    "source_column": "R",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I think that I would like to use this system frequently",
+    "source_sheet": "Voice",
+    "source_column": "T",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I found the system unnecessarily complex",
+    "source_sheet": "Voice",
+    "source_column": "U",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I thought the system was easy to use",
+    "source_sheet": "Voice",
+    "source_column": "V",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I think that I would need the support of a technical person to be able to use this system",
+    "source_sheet": "Voice",
+    "source_column": "W",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I found the various functions in this system were well integrated",
+    "source_sheet": "Voice",
+    "source_column": "X",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I thought there was too much inconsistency in this system",
+    "source_sheet": "Voice",
+    "source_column": "Y",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I would imagine that most people would learn to use this system very quickly",
+    "source_sheet": "Voice",
+    "source_column": "Z",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I found the system very cumbersome to use",
+    "source_sheet": "Voice",
+    "source_column": "AA",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I felt very confident using the system",
+    "source_sheet": "Voice",
+    "source_column": "AB",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I needed to learn a lot of things before I could get going with this system",
+    "source_sheet": "Voice",
+    "source_column": "AC",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Individual SUS Score",
+    "source_sheet": "Voice",
+    "source_column": "AD",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system is capable of interpreting situations correctly.",
+    "source_sheet": "Voice",
+    "source_column": "AI",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system state was always clear to me.",
+    "source_sheet": "Voice",
+    "source_column": "AJ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I already know similar systems.",
+    "source_sheet": "Voice",
+    "source_column": "AK",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The developers are trustworthy.",
+    "source_sheet": "Voice",
+    "source_column": "AL",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "One should be careful with unfamiliar automated systems.",
+    "source_sheet": "Voice",
+    "source_column": "AM",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system works reliably.",
+    "source_sheet": "Voice",
+    "source_column": "AN",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system reacts unpredictably.",
+    "source_sheet": "Voice",
+    "source_column": "AO",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The developers take my well-being seriously.",
+    "source_sheet": "Voice",
+    "source_column": "AP",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I trust the system.",
+    "source_sheet": "Voice",
+    "source_column": "AQ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "A system malfunction is likely.",
+    "source_sheet": "Voice",
+    "source_column": "AR",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I was able to understand why things happened.",
+    "source_sheet": "Voice",
+    "source_column": "AS",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I rather trust a system than mistrust it.",
+    "source_sheet": "Voice",
+    "source_column": "AT",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system is capable of taking over complicated tasks.",
+    "source_sheet": "Voice",
+    "source_column": "AU",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I can rely on the system.",
+    "source_sheet": "Voice",
+    "source_column": "AV",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "The system might make sporadic errors.",
+    "source_sheet": "Voice",
+    "source_column": "AW",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "It is difficult to identify what the system will do next.",
+    "source_sheet": "Voice",
+    "source_column": "AX",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I have already used similar systems.",
+    "source_sheet": "Voice",
+    "source_column": "AY",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Automated systems generally work well.",
+    "source_sheet": "Voice",
+    "source_column": "AZ",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "I am confident about the system's capabilities.",
+    "source_sheet": "Voice",
+    "source_column": "BA",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Reliability/Competence (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BB",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Understanding/Predictability (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BC",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Familiarity (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BD",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Intention of Developers (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BE",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Propensity to Trust (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BF",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Trust in Automation (mean)",
+    "source_sheet": "Voice",
+    "source_column": "BG",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  },
+  {
+    "file": "voice.csv",
+    "field": "Overall TiA (mean; use with caution)",
+    "source_sheet": "Voice",
+    "source_column": "BH",
+    "source_header_row": 4,
+    "source_participant_rows": "5:24"
+  }
+]
